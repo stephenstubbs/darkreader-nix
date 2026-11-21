@@ -41,6 +41,9 @@ chromium \
   https://example.com
 ```
 
+Supported flake systems are `aarch64-darwin`, `aarch64-linux`, and
+`x86_64-linux`, matching the pinned nixpkgs' platform support.
+
 ### With CloakBrowser / agent-browser
 
 agent-browser's own `--extension` plumbing does not reliably register the
